@@ -1,0 +1,6 @@
+psutil>=5.9
+pystray>=0.19
+Pillow>=10.0
+WMI>=1.5.1
+pywin32>=306
+pyinstaller>=6.0

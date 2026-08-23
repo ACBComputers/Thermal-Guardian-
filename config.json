@@ -1,0 +1,42 @@
+{
+  "cpu_warn_c": 85,
+  "cpu_critical_c": 95,
+  "gpu_warn_c": 83,
+  "gpu_critical_c": 90,
+
+  "heavy_load_offset_c": 5,
+
+  "poll_interval_normal_sec": 5,
+  "poll_interval_heavy_sec": 2,
+
+  "heavy_apps": [
+    "obs64.exe", "obs32.exe", "obs.exe",
+    "streamlabs obs.exe", "slobs-client.exe",
+    "xsplit.core.exe",
+    "starcitizen.exe", "rsilauncher.exe",
+    "javaw.exe"
+  ],
+
+  "heavy_cpu_util_pct": 80,
+  "heavy_gpu_util_pct": 80,
+  "heavy_util_sustained_sec": 20,
+
+  "alarm_repeat_sec": 6,
+  "beep_pattern": [[1000, 300], [1400, 300]],
+  "critical_beep_pattern": [[1600, 200], [1600, 200], [1600, 200]],
+
+  "silence_minutes": 10,
+
+  "enable_recording_backup": true,
+  "recording_backup_dir": "%USERPROFILE%\\Documents\\Thermal Guardian Backups",
+  "recording_backup_interval_sec": 60,
+  "recording_active_window_sec": 30,
+  "extra_recording_folders": [],
+
+  "enable_emergency_app_save": true,
+  "emergency_save_apps": ["filmora.exe"],
+
+  "enable_emergency_shutdown": false,
+  "emergency_shutdown_offset_c": 5,
+  "shutdown_delay_sec": 30
+}
